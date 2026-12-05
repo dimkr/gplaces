@@ -112,7 +112,7 @@ jobs:
   macos:
     strategy:
       matrix:
-        runson: ["macos-14", "macos-26-intel", "macos-latest"]
+        runson: ["macos-15", "macos-26-intel", "macos-latest"]
     runs-on: ${{ matrix.runson }}
     steps:
       - name: Install dependencies
