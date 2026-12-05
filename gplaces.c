@@ -936,7 +936,7 @@ static void mkcert(const char *crtpath, const char *keypath) {
 #endif
 
 	if ((days = get_var_integer("DAYS", 1825)) <= 0) days = 1825;
-	if ((curve = set_var(&variables, "CURVE", NULL)) == NULL || *curve == '\0') curve = SN_X9_62_prime256v1;
+	if ((curve = set_var(&variables, "CURVE", NULL)) == NULL || *curve == '\0') curve = SN_secp384r1;
 	if ((digest = set_var(&variables, "DIGEST", NULL)) == NULL || *digest == '\0') digest = LN_sha256;
 
 #if OPENSSL_VERSION_NUMBER < 0x30000000L

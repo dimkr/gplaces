@@ -28,8 +28,8 @@ set whatis							gemi.dev/cgi-bin/wp.cgi/view
 sub									midnight.pub
 sub									antenna.michaelnordmeyer.com
 
-# define the client certificate curve or "" to fall back to prime256v1
-set curve							"prime256v1"
+# define the client certificate curve or "" to fall back to secp384r1
+set curve							"secp384r1"
 
 # define the client certificate digest or "" to fall back to sha256
 set digest							"sha256"
