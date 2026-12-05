@@ -67,6 +67,14 @@
   <developer_name>Dima Krasner</developer_name>
 
   <releases>
+    <release date="2026-12-05" version="0.20.6">
+      <description>
+        <ul>
+          <li>Default curve is secp384r1, not secp256r1</li>
+        </ul>
+      </description>
+    </release>
+
     <release date="2026-09-05" version="0.20.5">
       <description>
         <ul>
